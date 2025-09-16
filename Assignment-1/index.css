@@ -1,0 +1,92 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+    header .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    header .social a {
+      color: white;
+      margin-left: 10px;
+      text-decoration: none;
+    }
+
+    nav {
+      background: #444;
+      display: flex;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      display: flex;
+      margin: 20px;
+    }
+
+    aside {
+      width: 25%;
+      background: #fff;
+      padding: 15px;
+      margin-right: 20px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    main {
+      width: 75%;
+    }
+    .card {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 15px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    .card img {
+    width: 400px;
+      /* max-width: 100%; */
+      height: auto;
+    }
+    .card h3 {
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    .Sidebar-menu a{
+      color: black;
+      margin-right: 15px;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px;
+    }
+
+    .Sidebar-menu{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items:center;
+    }
